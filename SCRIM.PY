@@ -4,7 +4,7 @@ from discord.ext import commands
 # ─────────────────────────────────────────────
 #  CONFIG
 # ─────────────────────────────────────────────
-BOT_TOKEN = "MTU2NzYzOTY0OTQ5NTgxMDA3OA.G_c1xo.SbAmnyIc2NMB0-4qUNOItYP6RAHiv7js9urEhU"
+BOT_TOKEN = "MTU2NzYzOTY0OTQ5NTgxMDA3OA.GLz8X_.kk3NMYNmmsVFB4-MpP7opikk0axCNnEtiF-Jk0"
 
 BANNER_URL = (
     "https://cdn.discordapp.com/attachments/1533821938206638192/"
